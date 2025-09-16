@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="my">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title> Personal Website </title>
+<style>
+body { font-family: 'Segoe UI', sans-serif; background: #f0f8ff; margin: 0; padding: 0; }
+header { text-align: center; padding: 40px 20px; background: linear-gradient(135deg, #42a5f5, #ab47bc); color: #fff; }
+header img { width: 150px; height: 150px; border-radius: 50%; border: 5px solid #fff; box-shadow: 0 6px 20px rgba(0,0,0,0.3); }
+header h1 { margin: 15px 0 5px; font-size: 36px; }
+header p { font-size: 18px; margin: 5px 0; }
+.links a, .btn { display: inline-block; margin: 8px; padding: 12px 20px; border-radius: 30px; text-decoration: none; font-size: 16px; font-weight: bold; color: #fff; background: linear-gradient(135deg, #26c6da, #00acc1); transition: all 0.3s ease; box-shadow: 0 4px 10px rgba(0,0,0,0.1); }
+.links a:hover, .btn:hover { transform: translateY(-3px); background: linear-gradient(135deg, #00bfa5, #00897b); }
+.container { max-width: 1000px; margin: auto; padding: 30px; }
+section { margin-bottom: 60px; }
+h2 { font-size: 26px; margin-bottom: 20px; border-left: 6px solid #42a5f5; padding-left: 10px; }
+.grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 20px; }
+.card, .diary-card { background: #fff; border-radius: 20px; padding: 20px; box-shadow: 0 6px 15px rgba(0,0,0,0.1); transition: transform 0.3s; }
+.card:hover, .diary-card:hover { transform: translateY(-5px); }
+.skill-bar { background: #eee; border-radius: 20px; overflow: hidden; margin: 10px 0; }
+.skill-fill { height: 20px; border-radius: 20px; text-align: right; color: #fff; padding-right: 10px; line-height: 20px; width: 0; transition: width 1.5s ease-in-out; }
+/* Colorful skill bars */
+.skill-html { background: linear-gradient(90deg, #f16529, #e44d26); }
+.skill-css { background: linear-gradient(90deg, #2965f1, #1e40af); }
+.skill-js { background: linear-gradient(90deg, #f7df1e, #f0c419); color:#000; }
+.skill-python { background: linear-gradient(90deg, #306998, #ffd43b); color:#000; }
+
+.slideshow-container { position: relative; max-width: 1000px; margin: auto; border-radius: 12px; overflow: hidden; box-shadow: 0 6px 20px rgba(0,0,0,0.2); }
+.mySlides { display: none; }
+.mySlides img { width: 100%; height: 400px; object-fit: cover; cursor: pointer; border-radius: 12px; }
+.prev, .next { cursor: pointer; position: absolute; top: 50%; transform: translateY(-50%); padding: 16px; color: white; font-weight: bold; font-size: 20px; background: rgba(0,0,0,0.4); border-radius: 50%; user-select: none; }
+.next { right: 10px; } .prev { left: 10px; }
+.prev:hover, .next:hover { background: rgba(0,0,0,0.7); }
+.dots { text-align: center; padding: 10px; }
+.dot { cursor: pointer; height: 12px; width: 12px; margin: 0 5px; background-color: #bbb; border-radius: 50%; display: inline-block; transition: background-color 0.6s ease; }
+.active, .dot:hover { background-color: #717171; }
+.diary-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 20px; }
+.diary-card a { text-decoration: none; color: #42a5f5; font-weight: bold; }
+input, textarea { padding: 10px; width: 80%; margin: 5px; border-radius: 8px; border: 1px solid #ccc; font-size: 14px; }
+textarea { height: 100px; resize: none; }
+button { cursor: pointer; }
+footer { text-align: center; padding: 20px; background: #f5f5f5; color: #777; }
+</style>
+</head>
+<body>
+
+<header>
+  <img src="my profile.jpg" alt="Profile Picture">
+  <h1>WaiYanMinKo</h1>
+  <p>Developer | Poet | Creator</p>
+  <div class="links">
+    <a href="https://www.facebook.com/share/1RAomWxYLW/" target="_blank">📘 Facebook</a>
+    <a href="https://t.me/Kevim_677" target="_blank">✈️ Telegram</a>
+    <a href="https://www.tiktok.com/@just.call.mgkyaw?_t=ZS-8zlfVSdFE8m&_r=1" target="_blank">🎵 TikTok</a>
+    <a href="https://youtube.com/@bigbagforever4617?si=ezHkP9encVHr4hNH" class="btn" download>❤️‍🔥 My Idol</a>
+  </div>
+</header>
+
+<div class="container">
+
+<section>
+  <h2>👤 About Me</h2>
+  <p>အသက် ၁၇ နှစ်သာ ရှိသော်လည်း အဓိပ္ပာယ်ရှိသော အရာများကိုသာ လုပ်ဆောင်သူတစ်ဦး ဖြစ်ပါသည်။ ဘောလုံးကန်ခြင်းကို အလွန် စိတ်အားထက်သန်၍ ရူးသွပ်သူတစ်ဦး ဖြစ်ပါသည်။ ထို့ပြင် နည်းပညာပိုင်းကိုလည်း ကောင်းစွာ နားလည်တက်ကြွမ်းပြီး အကျိုးရှိစွာ အသုံးချနိုင်သူတစ်ဦး ဖြစ်ပါသည်။</p>
+</section>
+
+<section>
+  <h2>📄 My Skills</h2>
+  <div class="skill-bar"><div class="skill-fill skill-html" data-percent="80%">Football 80%</div></div>
+  <div class="skill-bar"><div class="skill-fill skill-css" data-percent="70%">Technology 70%</div></div>
+  <div class="skill-bar"><div class="skill-fill skill-js" data-percent="85%">English 85%</div></div>
+  <div class="skill-bar"><div class="skill-fill skill-python" data-percent="100%">Love 100% </div></div>
+</section>
+
+<section>
+  <h2>📷 Portfolio / Gallery</h2>
+  <div class="slideshow-container">
+    <div class="mySlides"><img src="Slide1.jpg" alt="Travel"></div>
+    <div class="mySlides"><img src="slide 2.jpg" alt="Family"></div>
+    <div class="mySlides"><img src="slide 3.jpg" alt="Nature"></div>
+    <a class="prev" onclick="plusSlides(-1)">❮</a>
+    <a class="next" onclick="plusSlides(1)">❯</a>
+  </div>
+  <div class="dots">
+    <span class="dot" onclick="currentSlide(1)"></span>
+    <span class="dot" onclick="currentSlide(2)"></span>
+    <span class="dot" onclick="currentSlide(3)"></span>
+  </div>
+</section>
+
+
+<section>
+  <h2>My Favorite Musics List</h2>
+  
+  <a href="https://youtu.be/lacIt7i7lfA?si=gwp-Tc_EilCmUyU5" target="_blank" class="btn">🎵 BigBag - Nostalgia </a>
+    <a href="https://youtu.be/b0HxB7tM8no?si=H9ZR8oFXsnweTn5E" target="_blank" class="btn">🎵 Idiots  - မင်းနဲ့ပတ်သက်ရင်</a>
+    <a href="https://youtu.be/ZMHAanMhO5A?si=sgdPIxmuJkPegbpS" target="_blank" class="btn">🎵 Wine Su Khing Thein - လှည့်စားပါ</a>
+    <a href="https://youtu.be/WtJnbzIvgUo?si=OnUBO7TkYWVjR5Ev" target="_blank" class="btn">🎵 R Zar Ni - ဖြတ်</a>
+  <div style="margin-top:20px; text-align:center;">
+    <iframe width="300" height="150" 
+      src="https://www.youtube.com/embed/lacIt7i7lfA?rel=0" 
+      title="Favorite Music" frameborder="0" 
+      allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen>
+    </iframe>
+  </div>
+</section>
+
+<!DOCTYPE html>
+<html lang="my">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Personal Hub - Poems</title>
+<style>
+body { font-family: 'Segoe UI', sans-serif; background: #f0f8ff; margin: 0; padding: 0; }
+header { text-align: center; padding: 40px 20px; background: linear-gradient(135deg, #42a5f5, #ab47bc); color: #fff; }
+header img { width: 150px; height: 150px; border-radius: 50%; border: 5px solid #fff; box-shadow: 0 6px 20px rgba(0,0,0,0.3); }
+header h1 { margin: 15px 0 5px; font-size: 36px; }
+header p { font-size: 18px; margin: 5px 0; }
+.links a, .btn { display: inline-block; margin: 8px; padding: 12px 20px; border-radius: 30px; text-decoration: none; font-size: 16px; font-weight: bold; color: #fff; background: linear-gradient(135deg, #26c6da, #00acc1); transition: all 0.3s ease; box-shadow: 0 4px 10px rgba(0,0,0,0.1); }
+.links a:hover, .btn:hover { transform: translateY(-3px); background: linear-gradient(135deg, #00bfa5, #00897b); }
+.container { max-width: 1000px; margin: auto; padding: 30px; }
+section { margin-bottom: 60px; }
+h2 { font-size: 26px; margin-bottom: 20px; border-left: 6px solid #42a5f5; padding-left: 10px; }
+.diary-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 20px; }
+.diary-card { background: #fff; border-radius: 20px; padding: 20px; box-shadow: 0 6px 15px rgba(0,0,0,0.1); transition: transform 0.3s; text-align: center; cursor: pointer; }
+.diary-card:hover { transform: translateY(-5px); }
+.diary-card h3 { margin: 0; color: #42a5f5; }
+.poem-container { display: none; background: #fff; border-radius: 20px; padding: 30px; box-shadow: 0 8px 25px rgba(0,0,0,0.2); margin-top: 20px; max-height: 80vh; overflow-y: auto; }
+.poem-container.active { display: block; }
+.poem-container h2 { color: #42a5f5; margin-bottom: 20px; text-align: center; }
+.poem-container p { font-size: 18px; line-height: 1.8; white-space: pre-line; text-align: left; }
+.back-btn { display: inline-block; margin-top: 20px; text-decoration: none; color: #fff; background: linear-gradient(135deg,#26c6da,#00acc1); padding: 10px 20px; border-radius: 12px; transition: 0.3s; cursor: pointer; }
+.back-btn:hover { background: linear-gradient(135deg,#00bfa5,#00897b); }
+
+.clock-card {
+  text-align: center;
+  font-size: 36px;
+  font-weight: bold;
+  color: #fff;
+  background: linear-gradient(135deg, #42a5f5, #ab47bc);
+  width: 200px;
+  margin: 20px auto;
+  padding: 15px 0;
+  border-radius: 20px;
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.2);
+}
+</style>
+</head>
+<body>
+
+
+
+<section>
+  <h2>📖 Diary / Poems</h2>
+  <div class="diary-grid">
+    <div class="diary-card" onclick="showPoem(1)"><h3>ခက်နှောင်း</h3></div>
+    <div class="diary-card" onclick="showPoem(2)"><h3>Mg Kyaw </h3></div>
+    <div class="diary-card" onclick="showPoem(3)"><h3>ရင်တွင်းဖြစ်</h3></div>
+  </div>
+
+  <!-- Full Poem 1 -->
+  <div id="poem1" class="poem-container">
+    <h2>မဖြစ်နိုင်တော့</h2>
+    <p>မဖြစ်နိုင်တဲ့အခါ
+မဖြစ်နိုင်တဲ့ အတိုင်းလေးကို လက်ခံလိုက်တယ် ။
+အဆင်မပြေတဲ့ အချိန်တွေမှာ
+မပြေတဲ့အတိုင်းလေး နေလိုက်တယ် ။
+ကြိုးစားလုပ်ယူရတာမျိုးတွေ မလုပ်ချင်တော့ဘူး ။
+ကိုယ့်စိတ်ကို ချည်နှောင်ထားရတာ ပင်ပန်းတယ် ။
+
+    </p>
+    <span class="back-btn" onclick="hidePoem()">🔙 Back</span>
+  </div>
+
+  <!-- Full Poem 2 -->
+  <div id="poem2" class="poem-container">
+    <h2>လေနှင်ရာ</h2>
+    <p>
+ထွက်သွားပေးမယ်"ဆိုတဲ့လူကို
+တားလဲမတားရဲသလို ဆွဲလဲမထားရဲဘူး။
+    </p>
+    <span class="back-btn" onclick="hidePoem()">🔙 Back</span>
+  </div>
+
+  <!-- Full Poem 3 -->
+  <div id="poem3" class="poem-container">
+    <h2>မီးစ</h2>
+    <p>
+ဖောက်ပြန်ဖူးတဲ့သူက ဖောက်ပြန်နေအုံးမှာပဲ
+လိမ်တတ်တဲ့သူက ဆက်လိမ်နေအုံးမှာပဲ။
+
+အစားထိုးတတ်တဲ့လူက အစားထိုးနေအုံးမှာပဲ
+အသုံးချတတ်တဲ့လူက ဆက်အသုံးချနေအုံးမှာပဲ
+
+သွားလဲမပြောနဲ့ သွားလဲမတားနဲ့
+အဲ့လိုလူက ဗီဇနဲ့ကိုလာတာ
+
+တကယ်ချစ်ရင် မလိမ်ပါနဲ့။
+
+လိမ်တဲ့ သူကို ဘယ်သူမဆို နောက်ထပ်တခါ 
+ယုံကြည်ပေးဖို့ ပိုခက်ခဲသွားတတ်ကြလို့ပါဘဲ။
+
+သိသိရက်နဲ့ အလိမ်ခံလိုက်တာဘဲ ရှိပါတယ်။
+ရိုးသားပြီး မုသားမပါတဲ့ တန်ဖိုးကဘာနဲ့ မှလဲလို့မရပါဘူး။
+
+တခါတလေမှာ ကိုယ့်ကို လိမ်နေမှန်း သိသိရက်နဲ့  
+မသိချင်ယောင်ဆောင်ပြီး နေပေးလိုက်တယ်ဆိုတာ
+ကလဲ ကျန်ရှိ နေတဲ့ ချစ်ခြင်းမေတတ္တာလေးတွေ 
+ထိခိုက် ပွန်းပဲ့ သွားမှာ စိုးလို့ ဆိုတာလေးကို 
+သိရင်သိပ်ကောင်းမယ်။
+
+ကိုယ့်ကို လိမ်တာ မကြိုက် ရင် 
+တပါးသူကိုလဲ အရင်မလိမ်မိဖို့ ကြိုးစားပြီး
+နေတတ်ရမယ်လို့ထင်ပါတယ်။
+
+ဒါလေးကို ကိုယ်ချင်းစာ တရားလို့ခေါ်မယ်ထင်ပါတယ်။
+    </p>
+    <span class="back-btn" onclick="hidePoem()">🔙 Back</span>
+  </div>
+
+</section>
+
+</div>
+
+<script>
+function showPoem(num){
+  let poems = document.querySelectorAll('.poem-container');
+  poems.forEach(p => p.classList.remove('active'));
+  document.getElementById('poem'+num).classList.add('active');
+  document.getElementById('poem'+num).scrollIntoView({behavior:"smooth"});
+}
+
+function hidePoem(){
+  let poems = document.querySelectorAll('.poem-container');
+  poems.forEach(p => p.classList.remove('active'));
+  window.scrollTo({top:0, behavior:"smooth"});
+}
+</script>
+
+</body>
+</html>
+
+</div>
+
+
+</footer>
+
+<script>
+// Skills animation
+document.addEventListener("DOMContentLoaded", function() {
+  const skills = document.querySelectorAll('.skill-fill');
+  skills.forEach(skill => {
+    skill.style.width = skill.getAttribute('data-percent');
+  });
+});
+
+// Slideshow
+let slideIndex = 1;
+showSlides(slideIndex);
+function plusSlides(n){ showSlides(slideIndex += n); }
+function currentSlide(n){ showSlides(slideIndex = n); }
+function showSlides(n){
+  let i;
+  let slides = document.getElementsByClassName("mySlides");
+  let dots = document.getElementsByClassName("dot");
+  if(n > slides.length){slideIndex = 1}    
+  if(n < 1){slideIndex = slides.length}
+  for(i=0;i<slides.length;i++){slides[i].style.display="none";}
+  for(i=0;i<dots.length;i++){dots[i].className=dots[i].className.replace(" active","");}
+  slides[slideIndex-1].style.display="block";  
+  dots[slideIndex-1].className += " active";
+}
+
+// Auto slideshow every 5 seconds
+setInterval(function(){ plusSlides(1); }, 5000);
+</script>
+
+</body>
+</html>
+<div id="clock" class="clock-card">00:00:00</div>
+
+<script>
+function updateClock() {
+  const clock = document.getElementById('clock');
+  const now = new Date();
+  let hours = now.getHours().toString().padStart(2,'0');
+  let minutes = now.getMinutes().toString().padStart(2,'0');
+  let seconds = now.getSeconds().toString().padStart(2,'0');
+  clock.textContent = `${hours}:${minutes}:${seconds}`;
+}
+
+// Update every second
+setInterval(updateClock, 1000);
+updateClock(); // Initial call
+</script>
+<footer>
+  &copy; Create bY WaiYanMinKo . All rights reserved.
+</footer>
